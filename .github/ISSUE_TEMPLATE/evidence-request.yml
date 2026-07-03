@@ -1,0 +1,28 @@
+name: Evidence Request
+about: Track PCI-DSS evidence collection work
+labels: evidence, compliance
+body:
+  - type: input
+    id: requirement
+    attributes:
+      label: Requirement or Domain
+      description: Example: access reviews, logging retention, vulnerability management
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence Needed
+      description: Describe the evidence, owner, date range, and expected format.
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Owner
+    validations:
+      required: true
+  - type: input
+    id: due_date
+    attributes:
+      label: Due Date

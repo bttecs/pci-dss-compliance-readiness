@@ -1,0 +1,23 @@
+name: Compliance Gap
+about: Track a PCI-DSS readiness gap or remediation item
+labels: gap, remediation
+body:
+  - type: textarea
+    id: gap
+    attributes:
+      label: Gap Summary
+      description: What is missing or not operating as expected?
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk / Impact
+    validations:
+      required: true
+  - type: textarea
+    id: remediation
+    attributes:
+      label: Remediation Plan
+    validations:
+      required: true

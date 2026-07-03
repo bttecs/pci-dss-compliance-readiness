@@ -1,0 +1,5 @@
+system_name,system_owner,environment,cde_or_connected,stores_processes_transmits_chd,network_zone,third_party,scope_decision,evidence_location,review_date
+payment_api,Security,production,CDE,processes,cde_app,no,in_scope,,
+token_vault,Security,production,CDE,stores,cde_app,no,in_scope,,
+corporate_email,IT,production,connected,no,corp,no,connected_to_scope,,
+siem,Security Operations,production,connected,no,monitoring,no,connected_to_scope,,

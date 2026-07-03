@@ -1,0 +1,4 @@
+system,user,role,privileged,mfa_enabled,last_login_days,business_owner,review_decision,remediation_ticket,review_date
+GitHub,user@example.com,admin,true,true,12,Engineering,approved,,
+Cloud Console,former@example.com,viewer,false,true,120,Infrastructure,remove_access,,
+SIEM,analyst@example.com,analyst,false,true,3,Security,approved,,

@@ -1,0 +1,71 @@
+{
+  "project": "PCI-DSS Compliance Readiness",
+  "required_domains": [
+    "validated_scope",
+    "policies_procedures",
+    "secure_sdlc",
+    "vulnerability_management",
+    "access_reviews",
+    "penetration_testing",
+    "logging_retention",
+    "assessor_review"
+  ],
+  "controls": [
+    {
+      "domain": "validated_scope",
+      "objective": "Define and validate PCI scope, including CDE systems, connected systems, people, processes, and data flows.",
+      "primary_evidence": "templates/scope-inventory.csv",
+      "owner": "Security / Compliance",
+      "status": "template_ready"
+    },
+    {
+      "domain": "policies_procedures",
+      "objective": "Maintain policies and procedures that explain how PCI controls are implemented and operated.",
+      "primary_evidence": "docs/02-policies-procedures.md",
+      "owner": "Security Governance",
+      "status": "template_ready"
+    },
+    {
+      "domain": "secure_sdlc",
+      "objective": "Document secure development, change management, code review, dependency review, and release controls.",
+      "primary_evidence": "docs/03-secure-sdlc.md",
+      "owner": "Engineering",
+      "status": "template_ready"
+    },
+    {
+      "domain": "vulnerability_management",
+      "objective": "Track scanning, vulnerability intake, remediation ownership, due dates, exceptions, and closure evidence.",
+      "primary_evidence": "templates/vulnerability-register.csv",
+      "owner": "Security Operations",
+      "status": "template_ready"
+    },
+    {
+      "domain": "access_reviews",
+      "objective": "Perform recurring access reviews for systems in scope and document remediation of inappropriate access.",
+      "primary_evidence": "templates/access-review-register.csv",
+      "owner": "IAM / System Owners",
+      "status": "template_ready"
+    },
+    {
+      "domain": "penetration_testing",
+      "objective": "Plan and retain evidence for internal, external, segmentation, and application penetration testing.",
+      "primary_evidence": "docs/06-penetration-testing.md",
+      "owner": "Security Testing",
+      "status": "template_ready"
+    },
+    {
+      "domain": "logging_retention",
+      "objective": "Define log sources, retention periods, alert review, time sync, integrity protections, and evidence exports.",
+      "primary_evidence": "docs/07-logging-retention.md",
+      "owner": "Security Operations",
+      "status": "template_ready"
+    },
+    {
+      "domain": "assessor_review",
+      "objective": "Prepare evidence, narratives, diagrams, interview owners, and exception records for assessor review.",
+      "primary_evidence": "templates/evidence-request-list.md",
+      "owner": "Compliance Lead",
+      "status": "template_ready"
+    }
+  ]
+}
